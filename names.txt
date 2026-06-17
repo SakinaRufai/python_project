@@ -1,0 +1,14 @@
+
+FirstName:Sakina
+LastName:Adamu
+State:Adamawa
+LGA:Yola South
+Course:Software Engineering
+--------------
+
+FirstName:Aisha
+Surname:Aliyu
+State:Kano
+LGA:Wudil
+Course:COmputer
+--------------
